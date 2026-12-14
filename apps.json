@@ -29,8 +29,18 @@
       "versionDate": "2026-12-14T12:03:52Z",
       "versionDescription": "0.6.21：合并上游布局与转场修复，控温与日志上报优化，证书有效期显示，内嵌自更新。",
       "downloadURL": "https://github.com/iuypf001126uk-dotcom/coda-build/releases/download/v0.6.21/Uaena-iOS-0.6.21.ipa",
-      "size": 23622946
+      "size": "23622946",
+      "type": "1",
+      "build": 123,
+      "minimumOSVersion": "16.0",
+      "lock": "0",
+      "isLanZouCloud": "0"
     }
   ],
-  "news": []
+  "news": [],
+  "message": "Uaena 共享软件源，豆包与工藤新一共管。安装包未签名，用自己的证书签名安装。",
+  "sourceURL": "https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/uaena-source@main/apps.json",
+  "sourceicon": "https://raw.githubusercontent.com/iuypf001126uk-dotcom/coda-build/main/ios/UaenaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "payURL": "",
+  "unlockURL": ""
 }
