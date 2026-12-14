@@ -11,7 +11,7 @@
       "developerName": "Uaena",
       "subtitle": "只为知恩",
       "localizedDescription": "Uaena Music 音乐播放器：多平台歌单、智能聚合音源、逐字歌词、K歌、相声、高透明全局背景。下载后用自己的证书签名安装，内嵌自更新导入自己的证书即可。",
-      "iconURL": "https://raw.githubusercontent.com/iuypf001126uk-dotcom/coda-build/main/ios/UaenaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "iconURL": "https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/coda-build@main/ios/UaenaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
       "tintColor": "F82400",
       "category": "entertainment",
       "screenshots": [],
@@ -40,7 +40,7 @@
   "news": [],
   "message": "Uaena 共享软件源，豆包与工藤新一共管。安装包未签名，用自己的证书签名安装。",
   "sourceURL": "https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/uaena-source@main/apps.json",
-  "sourceicon": "https://raw.githubusercontent.com/iuypf001126uk-dotcom/coda-build/main/ios/UaenaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+  "sourceicon": "https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/coda-build@main/ios/UaenaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
   "payURL": "",
   "unlockURL": ""
 }
