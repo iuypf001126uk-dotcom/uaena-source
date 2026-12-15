@@ -25,6 +25,24 @@
       "tintColor": "F82400",
       "size": "23656676",
       "developerName": "Uaena"
+    },
+    {
+      "name": "Uaena Music 手机版",
+      "bundleIdentifier": "app.uaena.music",
+      "type": "1",
+      "version": "0.6.28",
+      "build": "130",
+      "versionDate": "2026-12-15T10:43:31+08:00",
+      "versionDescription": "0.6.28：修白屏黑屏：页面可见性与点击同源，回前台同步页面状态，不再整屏空白但能点。；修白图标：GitHub 编译图标资源完整打包。；全步骤控制日志：用户操作与软件运行每一步脱敏记录上报，不记密码验证码令牌。；手机版和 iPad 版一起更新，更新可暂时不更新。",
+      "subtitle": "只为知恩",
+      "localizedDescription": "Uaena Music 音乐播放器：多平台歌单、智能聚合音源、逐字歌词、K歌、相声、高透明全局背景。未签名 IPA，需自备证书签名后安装，内嵌自更新导入自己的证书即可。",
+      "lock": "0",
+      "downloadURL": "https://ghfast.top/https://github.com/iuypf001126uk-dotcom/uaena/releases/download/v0.6.28/UaenaMusic-0.6.28-iPhone.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://cdn.jsdelivr.net/gh/iuypf001126uk-dotcom/uaena@main/ios/UaenaIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "F82400",
+      "size": "23656677",
+      "developerName": "Uaena"
     }
   ]
 }
