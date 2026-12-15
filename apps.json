@@ -10,7 +10,7 @@
   "apps": [
     {
       "name": "Uaena Music iPad版",
-      "bundleIdentifier": "app.uaena.music",
+      "bundleIdentifier": "app.uaena.music.ipad",
       "type": "1",
       "version": "0.6.32",
       "build": "136",
